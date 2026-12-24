@@ -256,3 +256,24 @@ input,textarea{border-radius:4px;border-color:#6b7554}
 .referral p{color:var(--muted);font-size:15px;max-width:760px}
 .referral p+p{margin-top:10px}
 section.section-rule > .referral{margin-top:0}
+
+/* guides, footer socials and SEO landing pages */
+.foot-brand{margin-top:14px}
+.foot-guides{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;margin-top:12px}
+.foot-guides span{color:var(--brass);font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.foot-guides a{margin:0 4px}
+.crumb{font-size:14px;color:var(--muted);margin:0 0 10px}
+.crumb a{color:var(--muted)}
+.guide-page p,.guide-page li{color:var(--muted);max-width:760px}
+.guide-page h2{margin-top:28px}
+.guide-page ul{list-style:none;margin:12px 0 0;padding:0}
+.guide-page li{position:relative;padding-left:26px;margin:6px 0}
+.guide-page li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23d7b25a' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'><path d='M1 2l4 4-4 4'/><path d='M6 2l4 4-4 4'/></svg>") center/14px no-repeat}
+.guide-shots{display:flex;flex-wrap:wrap;gap:14px;margin-top:16px}
+.guide-shots .shot.phone{width:160px}
+.guide-shots .shot.desk{width:min(100%,520px)}
+.guide-links{display:grid;gap:10px;margin-top:14px}
+.guide-links a{display:block;background:linear-gradient(180deg,rgba(215,178,90,.07),transparent 42%),var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;color:var(--text);text-decoration:none;box-shadow:inset 4px 0 0 var(--brass)}
+.guide-links a:hover{border-color:var(--accent);color:var(--accent2)}
+.guide-links strong{display:block;margin-bottom:4px}
+.guide-links span{color:var(--muted);font-size:14px}
