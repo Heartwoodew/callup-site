@@ -1,3 +1,22 @@
+(function(){
+  var src=new URLSearchParams(location.search);
+  var keep=[];
+  src.forEach(function(v,k){
+    if(k==="ref" || k.indexOf("utm_")==0) keep.push([k,v]);
+  });
+  if(!keep.length) return;
+  document.querySelectorAll('a[href*="app.callupapp.com.au"]').forEach(function(a){
+    try{
+      var u=new URL(a.href, location.href);
+      if(u.hostname!=="app.callupapp.com.au") return;
+      keep.forEach(function(pair){
+        if(!u.searchParams.has(pair[0])) u.searchParams.set(pair[0], pair[1]);
+      });
+      a.href=u.toString();
+    }catch(e){}
+  });
+})();
+
 (function(){var i=document.getElementById('staff');if(!i)return;var m=function(n){return new Intl.NumberFormat('en-AU',{style:'currency',currency:'AUD'}).format(n)};
 function u(){var s=Math.min(999,Math.max(0,Math.floor(Number(i.value)||0)));var t=50+5*s;document.getElementById('subtotal').textContent=m(t);document.getElementById('gst').textContent=m(t*.1);document.getElementById('total').textContent=m(t*1.1)}
 i.addEventListener('input',u);i.addEventListener('change',function(){i.value=Math.min(999,Math.max(0,Math.floor(Number(i.value)||0)));u()});u()})();
