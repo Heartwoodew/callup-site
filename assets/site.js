@@ -134,6 +134,22 @@ i.addEventListener('input',u);i.addEventListener('change',function(){i.value=Mat
 })();
 
 (function(){
+  var keep=new URLSearchParams(location.search);
+  keep.delete("region");
+  keep.delete("country");
+  document.querySelectorAll("[data-region-switch]").forEach(function(a){
+    a.addEventListener("click", function(){
+      var region=a.getAttribute("data-region-switch");
+      try{ localStorage.setItem("callup-region", region); }catch(e){}
+      var u=new URL(a.getAttribute("href"), location.href);
+      keep.forEach(function(v,k){ if(!u.searchParams.has(k)) u.searchParams.set(k,v); });
+      u.searchParams.set("region", region);
+      a.href=u.pathname + u.search + location.hash;
+    });
+  });
+})();
+
+(function(){
   function openHash(){
     var id=(location.hash||"").replace(/^#/,"");
     if(!id) return;
