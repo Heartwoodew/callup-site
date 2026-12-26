@@ -289,3 +289,16 @@ section.section-rule > .referral{margin-top:0}
 @media(max-width:650px){
 .region-switch{font-size:12px}
 }
+
+/* Launch offer banner. Hide site-wide by setting CALLUP_LAUNCH_OFFER to false in /assets/promo.js */
+.launch-offer{background:linear-gradient(180deg,rgba(240,90,22,.18),rgba(25,27,20,.96));border-bottom:1px solid var(--line);box-shadow:inset 4px 0 0 var(--accent),0 1px 0 rgba(215,178,90,.28)}
+.launch-offer-inner{display:flex;align-items:center;justify-content:space-between;gap:12px 18px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+.launch-offer-copy{margin:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;min-width:0;flex:1 1 240px}
+.launch-offer-copy strong{color:var(--text);font-size:15px;letter-spacing:.01em;line-height:1.35}
+.launch-offer-copy span{color:var(--brass);font-size:13px;line-height:1.35}
+.launch-offer .btn{flex:0 0 auto;white-space:nowrap}
+@media(max-width:650px){
+.launch-offer-inner{align-items:stretch;padding-top:12px;padding-bottom:12px}
+.launch-offer .btn{width:100%;text-align:center}
+.launch-offer-copy strong{font-size:14px}
+}
