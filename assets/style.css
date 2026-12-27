@@ -278,6 +278,30 @@ section.section-rule > .referral{margin-top:0}
 .guide-links strong{display:block;margin-bottom:4px}
 .guide-links span{color:var(--muted);font-size:14px}
 
+/* Blog listing and long-form articles */
+.blog-list{display:grid;gap:14px;margin-top:18px}
+.blog-card{display:block;background:linear-gradient(180deg,rgba(215,178,90,.07),transparent 42%),var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--text);text-decoration:none;box-shadow:inset 4px 0 0 var(--brass),inset 0 1px 0 rgba(215,178,90,.14)}
+.blog-card:hover{border-color:var(--accent);color:var(--accent2)}
+.blog-card h2{font-size:clamp(18px,2.6vw,24px);margin:6px 0 8px}
+.blog-card p{color:var(--muted);font-size:15px;max-width:760px}
+.blog-meta{color:var(--muted);font-size:14px;margin:8px 0 0}
+.blog-article p,.blog-article li{color:var(--muted);max-width:760px}
+.blog-article p{margin-top:12px}
+.blog-article .lead{margin-top:10px}
+.blog-article .blog-meta{margin-top:10px}
+.blog-article h2{margin-top:28px}
+.blog-article h3{margin-top:18px;color:var(--text)}
+.blog-article ul,.blog-article ol{margin:12px 0 0;padding:0}
+.blog-article ul + p,.blog-article ol + p{margin-top:12px}
+.blog-article ul{list-style:none}
+.blog-article ul li{position:relative;padding-left:26px;margin:6px 0}
+.blog-article ul li::before{content:"";position:absolute;left:0;top:.45em;width:14px;height:14px;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23d7b25a' stroke-width='1.8' stroke-linecap='square' stroke-linejoin='miter'><path d='M1 2l4 4-4 4'/><path d='M6 2l4 4-4 4'/></svg>") center/14px no-repeat}
+.blog-article ol{margin-left:22px}
+.blog-article ol li{margin:6px 0;padding-left:4px}
+.blog-article .checklist{margin-top:12px}
+.blog-faq{margin-top:8px}
+.blog-related{margin-top:28px}
+
 /* AU | US region switcher */
 .region-switch{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:700;letter-spacing:.08em;white-space:nowrap}
 .region-switch a{color:var(--muted);text-decoration:none}
