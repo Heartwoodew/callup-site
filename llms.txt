@@ -53,6 +53,7 @@ United States, from https://callupapp.com.au/us/:
 - Hide job pricing from crew: https://callupapp.com.au/hide-job-pricing-from-crew/
 - Purchase orders to invoicing: https://callupapp.com.au/purchase-orders-to-invoicing/
 - Prestarts, SWMS and site paperwork: https://callupapp.com.au/site-paperwork-prestarts-swms-app/
+- Wet hire dockets guide: https://callupapp.com.au/blog/wet-hire-dockets-earthworks-guide/
 - First blog guide: https://callupapp.com.au/blog/daily-job-sheets-plant-prestarts-earthworks-guide/
 - Privacy: https://callupapp.com.au/privacy/
 - Terms: https://callupapp.com.au/terms/
