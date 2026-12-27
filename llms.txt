@@ -2,13 +2,25 @@
 
 > CallUp is a phone-first jobs app for small trade and earthworks crews. It puts jobs, run sheets, site photos, timesheets, prestarts and SWMS on every phone. Built by Heartwood Earthworx Pty Ltd in Brisbane, Queensland, and used on that crew every day.
 
-CallUp is for small trade and earthworks crews in Australia, with a separate United States page for excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews. The office plans the week. The crew sees today's jobs, in order, on the phone.
+CallUp is for small trade and earthworks crews in Australia, with a separate United States page for excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews. The office plans the week. The crew sees today's jobs, in order, on the phone. CallUp runs in the phone's web browser.
+
+A longer plain-text reference is at https://callupapp.com.au/llms-full.txt.
+
+## Direct answers
+
+- What is CallUp? A phone-first jobs app for small trade and earthworks crews. Jobs, run sheets, site photos, timesheets and prestarts sit on every phone.
+- Who makes CallUp? Heartwood Earthworx Pty Ltd, ABN 31 667 738 098, Brisbane, Queensland. The company built CallUp to run its own earthworks crew and uses it every day.
+- How much does CallUp cost in Australia? $50/month + GST, including 1 person. Extra staff are $5/month + GST each. 14-day free trial, no card needed. No lock-in contract. Prices in AUD, GST added at 10%.
+- How much does CallUp cost in the United States? $50/month, including 1 person. Extra crew members are $5/month each. Sales tax extra where it applies. 14-day free trial, no credit card needed.
+- Does CallUp replace bookkeeping software? No. Download invoices as CSV files to upload into any bookkeeping software. CallUp does not replace the books.
+- Can crew see quotes and prices? No. Rates and quotes stay with authorised roles. Crew see their own jobs and paperwork.
+- Does CallUp work on a phone? Yes. CallUp is built phone-first and runs in the phone's web browser.
 
 ## Who it is for
 
 - Australian earthworks, landscaping, concreting, fencing, carpentry, tiling, plumbing, electrical and concrete cutting crews
 - US excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews
-- Owner-operators and small crews that currently run jobs from texts, phone calls and paper
+- Owner-operators and small crews that currently run jobs from texts, phone calls, spreadsheets, paper dockets and whiteboards
 
 ## Core features
 
@@ -53,10 +65,11 @@ United States, from https://callupapp.com.au/us/:
 - Hide job pricing from crew: https://callupapp.com.au/hide-job-pricing-from-crew/
 - Purchase orders to invoicing: https://callupapp.com.au/purchase-orders-to-invoicing/
 - Prestarts, SWMS and site paperwork: https://callupapp.com.au/site-paperwork-prestarts-swms-app/
-- First blog guide: https://callupapp.com.au/blog/daily-job-sheets-plant-prestarts-earthworks-guide/
+- Daily job sheets, plant prestarts and SWMS guide: https://callupapp.com.au/blog/daily-job-sheets-plant-prestarts-earthworks-guide/
 - Privacy: https://callupapp.com.au/privacy/
 - Terms: https://callupapp.com.au/terms/
-- App login and trial: https://app.callupapp.com.au/
+- App login and trial (Australia): https://app.callupapp.com.au/
+- Full LLM reference: https://callupapp.com.au/llms-full.txt
 
 ## Optional
 
