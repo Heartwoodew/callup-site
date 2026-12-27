@@ -4,11 +4,13 @@
 
 CallUp is for small trade and earthworks crews in Australia, with a separate United States page for excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews. The office plans the week. The crew sees today's jobs, in order, on the phone.
 
+CallUp runs in a web browser on the phone or computer. It is one plan with every feature included. CallUp does not replace bookkeeping software.
+
 ## Who it is for
 
 - Australian earthworks, landscaping, concreting, fencing, carpentry, tiling, plumbing, electrical and concrete cutting crews
 - US excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews
-- Owner-operators and small crews that currently run jobs from texts, phone calls and paper
+- Owner-operators and small crews that currently run jobs from texts, phone calls, spreadsheets, paper dockets and whiteboards
 
 ## Core features
 
@@ -39,6 +41,16 @@ United States, from https://callupapp.com.au/us/:
 - Sales tax extra where it applies
 - 14-day free trial, no credit card needed
 
+## Direct answers
+
+- What is CallUp? A phone-first jobs app for small trade and earthworks crews. Jobs, run sheets, photos, timesheets and site paperwork sit on every phone.
+- How much does CallUp cost in Australia? $50/month + GST including 1 person, plus $5/month + GST per extra staff member.
+- How much does CallUp cost in the United States? $50/month including 1 person, plus $5/month per extra crew member. Sales tax is extra where it applies.
+- Can crew see quotes and prices? No. Rates and quotes stay with supervisors, managers and admins.
+- Does CallUp replace the books? No. Download invoices as CSV files for bookkeeping software.
+- Full FAQ: https://callupapp.com.au/faq/
+- Longer machine-readable reference: https://callupapp.com.au/llms-full.txt
+
 ## Canonical URLs
 
 - Australia home: https://callupapp.com.au/
@@ -56,10 +68,12 @@ United States, from https://callupapp.com.au/us/:
 - First blog guide: https://callupapp.com.au/blog/daily-job-sheets-plant-prestarts-earthworks-guide/
 - Privacy: https://callupapp.com.au/privacy/
 - Terms: https://callupapp.com.au/terms/
-- App login and trial: https://app.callupapp.com.au/
+- App login and trial (Australia): https://app.callupapp.com.au/
+- App login and trial (United States): https://jobs.heartwoodew.com/app?region=US
 
 ## Optional
 
 - Sitemap: https://callupapp.com.au/sitemap.xml
+- Full LLM reference: https://callupapp.com.au/llms-full.txt
 - Contact email: admin@callupapp.com.au
 - Company: Heartwood Earthworx Pty Ltd, ABN 31 667 738 098, Brisbane, QLD

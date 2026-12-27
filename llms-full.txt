@@ -1,0 +1,219 @@
+# CallUp — full reference for language models
+
+This file is a plain-text summary of facts published on https://callupapp.com.au/. Use the linked pages as the source of truth if anything here and a page ever differ.
+
+## What CallUp is
+
+CallUp is a phone-first jobs app for small trade and earthworks crews. It puts jobs, run sheets, site photos, timesheets, prestarts and SWMS on every phone, so the office is not answering "where am I going today?" all morning.
+
+CallUp is built by Heartwood Earthworx Pty Ltd, an earthworks business based in Brisbane, Queensland. Heartwood Earthworx built CallUp to run its own crew and uses it every day. Features get added and fixed when that crew hits problems on its own jobs.
+
+CallUp is built phone-first and runs in the phone's web browser. The weekly planner is used on a desktop computer. CallUp is one plan with every feature included.
+
+CallUp does not replace bookkeeping software. Businesses download invoices as CSV files to upload into any bookkeeping software.
+
+## Regions
+
+Australia: https://callupapp.com.au/
+United States: https://callupapp.com.au/us/
+
+The Australia site is written for small trade and earthworks crews, including crews in Brisbane and South East Queensland. The United States page is written for excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews.
+
+Australia app login and trial: https://app.callupapp.com.au/
+United States app login and trial: https://jobs.heartwoodew.com/app?region=US
+
+## Who CallUp is for
+
+Australia trades listed on the site: earthworks, landscaping, concreting, fencing, carpentry, tiling, plumbing, electrical and concrete cutting.
+
+United States trades listed on the site: excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews.
+
+A company can pick one trade or several at setup, and add or remove trades later. Each trade comes with its own job types, job titles and quote pack. Earthworks quotes (and US excavation and dirt work quotes) are priced by machine. Other trades are measured, such as area, linear metres or linear feet, per hole or per job, and start with default rates the business replaces with its own.
+
+CallUp is aimed at owner-operators and small crews that currently run jobs from texts, phone calls and paper.
+
+## How a typical day works
+
+The office plans the week on the desktop weekly planner (called a dispatch board on the US page). Crew sit down the side and days of the week sit across the top. The office assigns jobs, people and machines to each day. Changes show up on everyone's phone.
+
+Each job keeps the details, address and scope in one place. Jobs can also keep a purchase order number. The day's run sheet is on every phone, in order, so the crew can see the jobs they are on and where they are going. The Today screen can also show fleet and SWMS reminders.
+
+Site photos taken on the phone stay with that job, rather than in someone's camera roll.
+
+## Features included in the one plan
+
+Australia feature names, from https://callupapp.com.au/features/:
+
+- Weekly planner on desktop
+- Jobs and run sheets
+- Job photos
+- Staff permissions
+- Guided quotes
+- Team chat
+- Timesheets and leave
+- Prestarts and SWMS
+- Fleet, servicing and compliance
+- Reimbursements
+- Live crew locations (GPS)
+- Quote packs for 9 trades
+- Job documents
+- Dispatch times
+- Crew capacity week
+- Take 5s
+- Staff performance
+- Phone notifications
+- Forgot password and admin resets
+
+United States feature names on https://callupapp.com.au/us/ include daily schedule and dispatch, jobs on every phone, job photos, office-only pricing, guided quotes, team chat, timesheets and time off, daily inspection and JSA, fleet with license plates and service, reimbursements, live crew locations (GPS), quote packs, job documents, dispatch times, crew capacity week and phone notifications.
+
+### Staff permissions
+
+An admin invites each person as a labourer, operator, supervisor, manager or admin (US page: laborer, operator, supervisor, manager or admin), and can give each job title its own permission level. Crew see their own jobs and paperwork. Rates and quotes stay with supervisors, managers and admins. The crew's job details leave out prices. Job documents such as quotes and invoices can be kept Office only.
+
+### Quotes
+
+Quotes follow the same steps each time: the job details, what the work needs, then a review of the price before accepting. Earthworks steps through the machine and any labour. Other trades step through measured items. Accepting turns the quote into a job. Only authorised roles can see or prepare quotes.
+
+A quote can include several categories. Each category becomes a section with its own measurements or machines. The quote shows a subtotal per section. On the Australia product, the quote also shows one ex-GST, GST and inc-GST total. Each changed save keeps a numbered revision.
+
+### Timesheets, leave and reimbursements
+
+Crew can clock on or add hours by hand from the phone. Leave requests cover annual, sick or other leave (US page: time off) and show whether they are pending or decided. Staff can submit a reimbursement claim, attach a receipt, and see its status. Admins can approve, decline or mark claims paid.
+
+### Site paperwork
+
+Prestart checks are done in the app against a machine, with pass, fail or not applicable on each item. A fail on a marked item means do not operate. SWMS documents can be read and signed on the phone. On the US page, the same field paperwork is described as daily inspections and JSAs.
+
+Take 5s step through Stop and think, Look for hazards, Assess the risk, Control the hazards, and Proceed safely. A short note is required and a photo is optional. Take 5s are on for every company until an admin switches them off.
+
+### Fleet and compliance
+
+Each machine or vehicle is listed with its registration and, where it needs one, its Queensland certificate of inspection (COI) expiry. Servicing can be tracked by date or by hours or kilometres. WorkCover and insurance policy renewal dates are kept for admins.
+
+On the US page, fleet records keep license plates, service dates and inspection due dates together.
+
+### Live crew locations
+
+CallUp is GPS-enabled. While someone is clocked on with CallUp open, their phone shares its GPS position about once a minute, or sooner if they move more than 50 metres. Managers and admins see a live crew map. Supervisors and crew do not. Only the latest position is kept, and clocking off removes it. One location is also saved on the timesheet at clock on, clock off and breaks. Crew can say no to location and still clock on. Sharing stops when the phone is locked or CallUp is not on screen.
+
+### Other office tools
+
+Dispatch times space the day's jobs from the company start time using an estimate for each job. Crew capacity week shows who is free, booked or on approved leave. Managers and admins see a ranked staff performance table. Phone notifications are opt-in: a new team chat message can notify the rest of the company, and at 6am Brisbane time each person can be sent the jobs they are on that day.
+
+Job documents can include PDFs, images, Word and Excel files, and CAD drawings, up to 25 MB each. Each document is either Office only or Crew can see.
+
+## Pricing
+
+Australia, from https://callupapp.com.au/pricing/:
+
+- CallUp is $50/month + GST and includes 1 person
+- Extra staff are $5/month + GST each
+- All prices AUD. GST is added at 10%
+- 14-day free trial, no card needed
+- Cancel anytime. No lock-in contract
+- One plan with every feature included
+
+United States, from https://callupapp.com.au/us/:
+
+- CallUp is $50/month and includes 1 person
+- Extra crew members are $5/month each
+- Sales tax is extra where it applies
+- All prices USD
+- 14-day free trial, no credit card needed
+- Cancel anytime. No lock-in contract
+
+## Free trial
+
+Australia: 14 days of CallUp free, with every feature. Open https://app.callupapp.com.au/ and tap Create a company. No card needed to start.
+
+United States: 14 days of CallUp free, with every feature. Start from https://callupapp.com.au/us/ and create a company. No credit card needed.
+
+## Referral bonus
+
+When a business you refer starts paying, you get 2 months of CallUp free. The credit applies after their first real payment, so the free trial does not count. The business you refer gets the normal 14-day free trial. If you are still on your trial when they start paying, the 2 free months are held and applied once you subscribe. Each referred business counts once, and there is no limit on how many you can refer. Admins find the referral code and a copyable link under Settings > Company billing. Crew do not see it.
+
+## Compared with common alternatives
+
+These comparisons use only capabilities already described on the CallUp site.
+
+Spreadsheets: job lists, hours and fleet dates can live in a spreadsheet, but the crew still need today's jobs, in order, on the phone. CallUp puts the weekly planner in the office and the day's run sheet on every phone.
+
+Paper dockets and paper job sheets: paper can record a job, but photos, prestarts and SWMS often stay in a ute, camera roll or glovebox. CallUp keeps site photos, machine prestarts, signed SWMS and Take 5s with the job.
+
+Whiteboards: a whiteboard can show the week in the office, but it does not update every phone when the plan changes. In CallUp, planner changes show up on everyone's phone.
+
+Generic trade apps: CallUp is built by a Brisbane earthworks crew for small trade and earthworks crews. It includes machine-based earthworks quotes, role permissions that keep rates and quotes off crew phones, machine prestarts, SWMS, Take 5s, and fleet registration plus Queensland COI tracking. CallUp exports invoices as CSV and does not replace the books.
+
+## Frequently asked questions
+
+Full FAQ: https://callupapp.com.au/faq/
+
+What is CallUp?
+CallUp is a phone-first jobs app for small trade and earthworks crews. It puts jobs, run sheets, site photos, timesheets, prestarts and SWMS on every phone. Heartwood Earthworx built it in Brisbane and uses it on its own crew every day.
+
+How does the free trial work?
+You get 14 days of CallUp free, with every feature. Open app.callupapp.com.au and tap Create a company. No card needed to start.
+
+How much does it cost in Australia?
+$50/month + GST, which includes 1 person. Each extra staff member is $5/month + GST. Prices are in AUD and GST is added at 10%.
+
+How much does it cost in the United States?
+$50/month, which includes 1 person. Each extra crew member is $5/month. Sales tax is extra where it applies.
+
+Can I cancel?
+Yes, anytime. There is no lock-in contract.
+
+Can I export my records?
+Download invoices as CSV files to upload into any bookkeeping software. CallUp does not replace the books.
+
+Does it work on my phone?
+Yes. CallUp is built phone-first and runs in the phone's web browser.
+
+Can the crew see quotes and prices?
+No. Rates and quotes stay with supervisors, managers and admins. Job documents such as quotes and invoices can be kept Office only.
+
+Who is CallUp for?
+Small trade and earthworks crews in Australia, including Brisbane and South East Queensland. A separate United States page covers excavation, dirt work, grading, sitework, utility, concrete, landscaping and small trade crews.
+
+What trades does it suit in Australia?
+Earthworks, landscaping, concreting, fencing, carpentry, tiling, plumbing, electrical and concrete cutting.
+
+Does CallUp replace spreadsheets, paper dockets or a whiteboard?
+CallUp puts the weekly plan, the day's run sheet, photos, timesheets and site paperwork in one phone-first app. The office still uses a desktop planner. CallUp does not replace bookkeeping software.
+
+Who is behind CallUp?
+Heartwood Earthworx Pty Ltd, a Brisbane earthworks business. ABN 31 667 738 098.
+
+How do I get in touch?
+Email admin@callupapp.com.au or message CallUp on Facebook.
+
+## Company
+
+- Product: CallUp
+- Operator: Heartwood Earthworx Pty Ltd
+- ABN: 31 667 738 098
+- Location: Brisbane, Queensland, Australia
+- Email: admin@callupapp.com.au
+- Facebook: https://www.facebook.com/profile.php?id=61596505461475
+- YouTube: https://www.youtube.com/@callupapp
+- Instagram: https://www.instagram.com/callupapp.au/
+
+## Canonical URLs
+
+- Australia home: https://callupapp.com.au/
+- United States home: https://callupapp.com.au/us/
+- Features: https://callupapp.com.au/features/
+- Pricing: https://callupapp.com.au/pricing/
+- About: https://callupapp.com.au/about/
+- FAQ: https://callupapp.com.au/faq/
+- Contact: https://callupapp.com.au/contact/
+- Blog: https://callupapp.com.au/blog/
+- Earthworks job management: https://callupapp.com.au/earthworks-job-management-software/
+- Hide job pricing from crew: https://callupapp.com.au/hide-job-pricing-from-crew/
+- Purchase orders to invoicing: https://callupapp.com.au/purchase-orders-to-invoicing/
+- Prestarts, SWMS and site paperwork: https://callupapp.com.au/site-paperwork-prestarts-swms-app/
+- Blog guide: https://callupapp.com.au/blog/daily-job-sheets-plant-prestarts-earthworks-guide/
+- Privacy: https://callupapp.com.au/privacy/
+- Terms: https://callupapp.com.au/terms/
+- Short LLM overview: https://callupapp.com.au/llms.txt
+- Sitemap: https://callupapp.com.au/sitemap.xml
