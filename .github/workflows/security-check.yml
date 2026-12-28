@@ -1,0 +1,66 @@
+name: Security check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  html-security-meta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify CSP, referrer, and GoatCounter on every HTML page
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import sys
+
+          root = Path(".")
+          pages = sorted(root.rglob("*.html"))
+          if not pages:
+              print("No HTML pages found")
+              sys.exit(1)
+
+          required = [
+              'http-equiv="Content-Security-Policy"',
+              'name="referrer" content="strict-origin-when-cross-origin"',
+              'data-goatcounter="https://callup.goatcounter.com/count"',
+              'src="//gc.zgo.at/count.js"',
+          ]
+          csp_needles = [
+              "https://gc.zgo.at",
+              "https://callup.goatcounter.com",
+              "object-src 'none'",
+              "base-uri 'self'",
+              "upgrade-insecure-requests",
+          ]
+
+          failed = False
+          for page in pages:
+              text = page.read_text(encoding="utf-8")
+              missing = [item for item in required if item not in text]
+              if "frame-ancestors" in text:
+                  missing.append("CSP must omit frame-ancestors in a meta tag")
+              # Confirm the CSP value itself allows GoatCounter and required directives.
+              marker = 'http-equiv="Content-Security-Policy" content="'
+              start = text.find(marker)
+              if start != -1:
+                  start += len(marker)
+                  end = text.find('"', start)
+                  csp = text[start:end]
+                  missing.extend(
+                      f"CSP missing {needle}" for needle in csp_needles if needle not in csp
+                  )
+              if missing:
+                  failed = True
+                  print(f"{page}: missing {', '.join(missing)}")
+              else:
+                  print(f"{page}: ok")
+
+          if failed:
+              sys.exit(1)
+          print(f"Checked {len(pages)} HTML pages")
+          PY
